@@ -1,10 +1,6 @@
 # Florin Sofinet
 
-I am a Senior Software Engineer with seven years of experience designing and delivering high-performance web applications. My work bridges frontend architecture and cloud infrastructure, combining secure system design and DevOps practices.
-
-I specialize in modernizing legacy applications leading migrations of old frameworks and micro-frontend architectures using new design systems to improve scalability, user experience and accelerate time to market.
-
-My cloud experience includes managing AWS infrastructure, specifically working with EKS, ALB, S3, SNS, SQS, and CloudFront.
+I am a Senior Software Engineer with seven years of experience designing and delivering high-performance web applications. I specialize in modernizing legacy applications leading migrations of old frameworks and micro-frontend architectures using modern design systems to improve scalability, user experience and accelerate time to market. My work lies at the intersection of frontend engineering and cloud infrastructure.
 
 ## Projects
 
