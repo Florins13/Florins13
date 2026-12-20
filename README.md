@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Florin
 
-<!--
-**Florins13/Florins13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer at CTW | BMW Group, based in Porto, Portugal. 
 
-Here are some ideas to get you started:
+I value reliable and domain centric architectures that stay simple today and scale easily tomorrow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My main focus
+
+- Software architecture and engineering initiatives
+- Product-first engineering and domain driven design
+- Modernization of complex systems incrementally
+- Cloud-native and distributed systems
+
+## Projects
+
+- [Micro-frontend API](https://htmlflow.org/docs/core-concepts#micro-frontends) — Author of the micro-frontend api implementation in [HtmlFlow](https://github.com/htmlflow), a type-safe HTML generation library for Java and Kotlin.
+
+- [Pizzaria Roma](https://www.pizzariaroma.pt) — Designed and developed a website for a local pizzeria. The content is configurable through a back office. Built with Flask, Flask-WTF, Jinja, Gunicorn deployed on a OVH ubuntu server.
+
+## Tech Stack
+
+**Languages:** JavaScript, TypeScript, Java
+
+**Frontend & Architecture:** React, Angular, Redux, TanStack, Nx, Monorepos, Micro-Frontends, Module Federation, SSR, Islands Hydration, Progressive SSR (PSSR), Playwright
+
+**Backend, Security & Databases:** REST APIs, Kafka, Spring, Quarkus, PostgreSQL, Redis, OAuth, OIDC
+
+**Cloud, DevOps & Observability:** AWS, Kubernetes, Terraform, GitHub Actions, Grafana
+
+---
+
+### Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/florin-sofinet/)
+
+
